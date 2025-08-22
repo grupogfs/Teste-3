@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOU LEVE – Guia rápido em 3 passos</title>
+<style>
+  :root{
+    --verde-escuro:#1F4D32;
+    --verde:#2F6B3F;
+    --bege:#F5EDDC;
+    --bege-escuro:#E8DFC9;
+    --texto:#183225;
+    --branco:#FFFFFF;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+    color:var(--texto); background:var(--bege);
+    line-height:1.45;
+  }
+  .container{max-width:1100px; margin:auto; padding:24px}
+  .hero{
+    background:linear-gradient(0deg, rgba(31,77,50,.05), rgba(31,77,50,.05)), var(--bege);
+    border:1px solid var(--bege-escuro); border-radius:16px; padding:28px; display:grid; gap:24px;
+  }
+  .logo{display:flex; align-items:center; gap:12px; font-weight:800; color:var(--verde-escuro)}
+  .logo .mark{
+    width:36px; height:36px; border-radius:50%; background:var(--verde);
+    display:inline-block; position:relative;
+  }
+  .logo .mark:after{
+    content:""; position:absolute; inset:8px; border:2px solid var(--bege); border-radius:50%;
+  }
+  h1{margin:0; font-size:clamp(26px,4.5vw,40px); color:var(--verde-escuro)}
+  p.lead{font-size:clamp(16px,2.6vw,20px); margin:.5rem 0 0}
+  .card{
+    background:var(--branco); border:1px solid var(--bege-escuro); border-radius:14px; padding:16px;
+    box-shadow:0 6px 18px rgba(31,77,50,.08);
+  }
+  form input, form button{
+    width:100%; padding:14px 16px; border-radius:10px; font-size:16px;
+  }
+  form input{
+    border:2px solid var(--verde-escuro); background:var(--bege);
+    color:var(--texto); outline:none;
+  }
+  form input::placeholder{color:#4a6b58}
+  .btn{
+    margin-top:10px; border:none; background:var(--verde-escuro); color:var(--branco);
+    font-weight:700; cursor:pointer; transition:filter .2s ease;
+  }
+  .btn:hover{filter:brightness(1.05)}
+  .benefits{display:grid; gap:12px; padding:8px 0}
+  .benefit{display:flex; gap:10px; align-items:flex-start}
+  .check{
+    width:22px; height:22px; border-radius:6px; background:var(--verde);
+    display:inline-grid; place-items:center; color:var(--branco); font-weight:800;
+  }
+  .proof{display:grid; gap:16px}
+  .pill{
+    display:inline-block; background:var(--verde-escuro); color:var(--branco);
+    padding:8px 14px; border-radius:999px; font-weight:700; text-align:center;
+  }
+  .split{display:grid; gap:24px}
+  @media (min-width:900px){
+    .hero{grid-template-columns:1.2fr .8fr; align-items:center}
+    .split{grid-template-columns:1fr 1fr}
+  }
+  .section{margin-top:28px}
+  .badge{font-size:13px; color:#2b4b3a}
+  .cta-bottom{
+    text-align:center; background:var(--verde-escuro); color:var(--branco);
+    padding:18px; border-radius:14px; font-weight:800; font-size:clamp(18px,2.5vw,22px);
+  }
+  .faq details{background:var(--branco); border:1px solid var(--bege-escuro); padding:14px; border-radius:12px}
+  .faq details+details{margin-top:10px}
+  .faq summary{cursor:pointer; font-weight:700; color:var(--verde-escuro)}
+  .footer{
+    margin:30px 0 10px; font-size:12px; color:#567461
+  }
+  a{color:var(--verde-escuro)}
+</style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HERO / PROMESSA -->
+    <section class="hero">
+      <div>
+        <div class="logo">
+          <span class="mark" aria-hidden="true"></span>
+          <span>SOU LEVE</span>
+        </div>
+        <h1>Descubra como mulheres comuns estão emagrecendo sem passar fome</h1>
+        <p class="lead">Baixe um guia rápido com <strong>3 passos</strong> para começar a queimar gordura de forma natural.</p>
+
+        <div class="section split">
+          <!-- Benefícios curtos -->
+          <div class="card">
+            <div class="benefits">
+              <div class="benefit"><span class="check">✓</span> Dicas práticas para <strong>queimar gordura</strong></div>
+              <div class="benefit"><span class="check">✓</span> Alimentos que aceleram o <strong>metabolismo</strong></div>
+              <div class="benefit"><span class="check">✓</span> Rotina simples de seguir — resultado sem sofrimento</div>
+            </div>
+            <span class="badge">+1.200 pessoas já baixaram</span>
+          </div>
+
+          <!-- Formulário / captação -->
+          <div class="card">
+            <form action="#" method="post">
+              <label for="lead" class="badge">Receba o guia por e-mail ou WhatsApp</label>
+              <input id="lead" name="lead" type="text" placeholder="Seu e-mail ou telefone" required>
+              <button class="btn" type="submit">Quero receber agora</button>
+              <small class="badge">Prometemos não enviar spam. Você pode sair quando quiser.</small>
+            </form>
+          </div>
+        </div>
+
+        <p class="section">
+          <span class="pill">Guia gratuito</span>
+          <span class="pill" style="background:var(--verde);">Leitura em 5 minutos</span>
+        </p>
+      </div>
+
+      <!-- Prova social / imagem -->
+      <div class="proof">
+        <div class="card">
+          <strong>Resultados reais</strong>
+          <p>"Segui o passo a passo por 2 semanas e já notei roupas mais folgadas — sem passar fome!" — <em>Larissa M.</em></p>
+        </div>
+        <div class="card">
+          <strong>Por dentro do que você recebe</strong>
+          <ul>
+            <li>Lista de compras “acelera-metabolismo”</li>
+            <li>Modelo de rotina em 3 passos</li>
+            <li>Checklist anti-fome emocional</li>
+          </ul>
+          <a href="#faq">Dúvidas frequentes →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Conteúdo Ponte (educa + pré-qualifica) -->
+    <section class="section split">
+      <div class="card">
+        <h3>Por que esta rotina funciona</h3>
+        <p>Ela combina saciedade, controle de picos de glicose e constância. Isso reduz a vontade de beliscar, aumenta energia e libera queima de gordura.</p>
+        <ol>
+          <li><strong>Equilíbrio</strong> de proteínas + fibras em cada refeição.</li>
+          <li><strong>Movimento curto</strong> pós-refeição (5–10 min).</li>
+          <li><strong>Rituais simples</strong> de sono e hidratação.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Para quem é</h3>
+        <ul>
+          <li>Mulheres ocupadas que querem leveza sem dietas loucas.</li>
+          <li>Quem já tentou de tudo e quer um começo claro.</li>
+          <li>Quem prefere resultados sustentáveis a curto e médio prazo.</li>
+        </ul>
+        <div class="cta-bottom">Quero receber o guia gratuito</div>
+      </div>
+    </section>
+
+    <!-- FAQ / Compliance -->
+    <section id="faq" class="section faq">
+      <h3>Dúvidas frequentes</h3>
+      <details>
+        <summary>O guia é 100% gratuito?</summary>
+        <p>Sim. Basta informar e-mail ou telefone para envio imediato.</p>
+      </details>
+      <details>
+        <summary>Preciso de equipamentos ou suplementos?</summary>
+        <p>Não. O foco é alimentação simples, passos práticos e rotina leve.</p>
+      </details>
+      <details>
+        <summary>Em quanto tempo vejo resultados?</summary>
+        <p>Muitas alunas relatam mudanças em 7–14 dias, variando por pessoa.</p>
+      </details>
+    </section>
+
+    <p class="footer">
+      © 2025 SOU LEVE. Conteúdo informativo; não substitui aconselhamento médico. 
+      Ao enviar seus dados, você concorda com nossa Política de Privacidade e de Cookies.
+    </p>
+  </div>
+</body>
+</html>
